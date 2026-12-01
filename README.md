@@ -34,10 +34,10 @@ The AWS RDS database it used has been shut down, so the app won't run as-is. The
 4. Start the client: `cd client && npm install && npm start`
 
 ## Database Info
-Global Temperatures
+1. Global Temperatures |
 Link: https://www.kaggle.com/datasets/eshummalik/global-temperature-trends
-Restaurants
+2. Restaurants |
 Link: https://www.kaggle.com/datasets/kwxdata/380k-restaurants-mostly-usa-based
-National Parks
+3. National Parks |
 Link: https://www.kaggle.com/datasets/nationalparkservice/park-biodiversity
 DDL located in the database folder 
