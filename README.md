@@ -40,4 +40,6 @@ Link: https://www.kaggle.com/datasets/eshummalik/global-temperature-trends
 Link: https://www.kaggle.com/datasets/kwxdata/380k-restaurants-mostly-usa-based
 3. National Parks |
 Link: https://www.kaggle.com/datasets/nationalparkservice/park-biodiversity
-DDL located in the database folder 
+
+
+_Note:_DDL located in the database folder 
