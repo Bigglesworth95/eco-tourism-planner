@@ -32,3 +32,12 @@ The AWS RDS database it used has been shut down, so the app won't run as-is. The
 2. Copy `server/config.example.json` to `server/config.json` and fill in your database host, user and password.
 3. Start the server: `cd server && npm install && npm start`
 4. Start the client: `cd client && npm install && npm start`
+
+## Database Info
+Global Temperatures
+Link: https://www.kaggle.com/datasets/eshummalik/global-temperature-trends
+Restaurants
+Link: https://www.kaggle.com/datasets/kwxdata/380k-restaurants-mostly-usa-based
+National Parks
+Link: https://www.kaggle.com/datasets/nationalparkservice/park-biodiversity
+DDL located in the database folder 
