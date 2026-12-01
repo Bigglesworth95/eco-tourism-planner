@@ -1,0 +1,9 @@
+{
+  "rds_host": "YOUR_VALUE_HERE",
+  "rds_port": "5432",
+  "rds_user": "YOUR_VALUE_HERE",
+  "rds_password": "YOUR_VALUE_HERE",
+  "rds_db": "parks_app_db",
+  "server_host": "localhost",
+  "server_port": "8080"
+}

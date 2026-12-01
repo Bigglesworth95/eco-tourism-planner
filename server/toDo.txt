@@ -1,0 +1,87 @@
+Conoslidation of Routes + Eliminating Page/Route Discrepancies
+
+Page MACRO info 
+-- Questions --
+Route 4 - if we are letting the user limit the number of results, should we order the results first?
+Route 4 - Ther are 26,000 different scientific names - how do we have the user select one? 
+    MUI autocomplete, but still, huge lag - need to look into virtualziation implementation
+Route 8: Removed Distinct to allow the query to run without erroring out: [42P10] ERROR: for SELECT DISTINCT, ORDER BY expressions must appear in select list
+
+----------------------------
+Requirements Per Page: 
+----------------------------
+Home Page: DONE
+        1) All criteria search for parks
+        2) Park Card shows key park data
+    Routes: author, bestParksAllData
+--------------------------
+Wildlife Guide`
+    Requirements for this page: 
+        1) explore biodiversity thru national parks -- 
+        2) identify where different species are found
+        3) identify stats on abundance for dif species
+    Routes: parksBySpecies, speciesByPark, endangered Species
+                
+----------------------------
+Restaurant Planner: DONE
+    Requirements: 
+        1) plan meals during the trip
+        2) provide key features to allow a user
+        to meet the preferences of their group
+
+    Routes: parksAndRestaurants, restaurantStatsForAPark, nonChainRestaurants
+
+-----------------------
+Park Visit Diary
+    Requirements: 
+    Allows users to document their own trips:
+        the park visited, 
+        favorite restaurant, 
+        favorite sighted animal; 
+        browse other users’ trips.
+
+    Relevant Routes: hidden gems, popularPicks, addVisit
+-----------------------
+ROUTES USED
+    YES 1. Author
+    YES 2. parksAndRestaurants
+    YES 3. parksBySpecies
+    YES 4. restaruantStatsForAPark
+    YES 5. bestParksAllData
+    YES 6. speciesByPark
+    YES 7. nonChainRestaurants
+    YES 8. endangeredSpecies
+9. hiddenGems
+10. Popular Picks
+    YES 11. park
+12. addvisit
+    YES 13. parksList
+    YES 14. speciesAutocomplete
+    YES 15. parkMonthlyTemps
+    YES 16. randomSpecies
+
+HomePage
+1. Author
+5. bestParksAllData
+
+ParkCard
+4. restaruantStatsForAPark
+11. park
+15. parkMonthlyTemps
+16. randomSpecies
+
+WildlifeGuide
+3. parksBySpecies
+6. speciesByPark
+8. endangeredSpecies
+14. speciesAutocomplete
+
+RestaurantPlanner
+2. parksAndRestaurants
+4. restaruantStatsForAPark
+7. nonChainRestaurants
+13. parksList
+
+Diary
+
+  Instead of Using parksAndWeather route, I created a route that returns average monthly temperature for a given park and implemented it on the park card feature.
