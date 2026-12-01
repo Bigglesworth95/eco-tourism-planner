@@ -1,8 +1,12 @@
 ## A web app that helps travelers find plan vacations to national parks based on various parameters such as weather, local restaurants, and wildlife among others.
 
-##Tech Stack.  React, Node, PostgreSQL and AWS RDS
+## Tech Stack.  
+1. React
+2. Node
+3. PostgreSQL
+4. AWS RDS
 
-##My Contributions: 
+## My Contributions: 
 1. I developed the box-search technique that limited queries to nearby locations to a maximum of 100 miles to avoid repeating lengthy, coordinate-based distance calculations (heuristic: 1.5 degrees = 100 miles)
 2. I wrote the SQL queries, including the get and autocomplete queries, located in the routes file
 3. I helped optimize the front-end, including implementing the autocomplete effect
