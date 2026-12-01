@@ -1,16 +1,11 @@
-Project Overview:
-This app is a parks companion that helps users discover where to go, what to eat, and what wildlife to explore. 
-It recommends parks and states based on interests in wildlife, weather, and restaurants; 
-lets visitors record their trips and uses that community data to highlight hidden gems and popular favorites; 
-helps users find and evaluate restaurants near any park, including unique non‑chain options; 
-and offers detailed wildlife information by showing which species live in each park, where specific species can be found, and where endangered species reside.
+## Project status
 
-How to Run Locally
+This was a group project for CIS 5500 (Database & Information Systems) at the University of Pennsylvania, completed in [Summer 2026].
+The AWS RDS database it used has been shut down, so the app won't run as-is. The screenshots below show it working.
 
-Open the project folder.
+## Running it yourself
 
-In one terminal, navigate to the server directory and type "npm start" to launch the server.
-
-In a separate terminal, navigate to the client directory and type "npm start" to launch the client.
-
-The browser should automatically open the application.
+1. Set up a [PostgreSQL/MySQL] database and load the data. The schema is in `[path/to/schema.sql]`, and the data came from [source, e.g. NPS API / Kaggle dataset].
+2. Copy `server/config.example.json` to `server/config.json` and fill in your database host, user and password.
+3. Start the server: `cd server && npm install && npm start`
+4. Start the client: `cd client && npm install && npm start`
